@@ -1,33 +1,47 @@
 [
     {
+        "title": "Solutions & AI Engineer",
+        "company": "All In Functional Health",
+        "start": "Sep 2026",
+        "end": "Present",
+        "bullets": [
+            "Co-built a serverless AWS genomics pipeline (HealthOmics, Lambda, EventBridge) that turns a raw DNA file into a finished client report — no manual steps.",
+            "Rebuilt the pipeline's data step on DuckDB + Parquet — 2× faster and 55% cheaper to run.",
+            "Built a gene data platform in Python + FastAPI that pulls gene data from 37 public biology databases and checks every value — one trusted source for every genetic report.",
+            "Built an AI research tool on Claude and 5 scholarly databases that answers health questions with cited sources — any claim the paper doesn't support is removed automatically.",
+            "Built AIFH Learn, a Node.js onboarding platform with narrated, animated lessons and interactive maps — new staff learn the whole system, and outdated content can't go live.",
+            "Built the pipeline's Excel/PDF report generator and a React dashboard — every sample is tracked."
+        ]
+    },
+    {
         "title": "Part-Time Automating Engineer",
         "company": "Botit App",
         "start": "Jan 2026",
-        "end": "Present",
+        "end": "Aug 2026",
         "bullets": [
-            "Built a daily Python scraping pipeline pulling live product and vendor data from supplier websites — keeps app inventory synchronized automatically, eliminating manual data entry entirely.",
-            "Engineered a personalized vendor email system delivering daily status-check emails tailored to each vendor's current state in the platform — replaced manual outreach and maintained supplier engagement at scale.",
-            "Developed an executive ops dashboard surfacing live KPIs, vendor health tables, and pipeline status in one view — gave CEO and management instant decision-making context without digging through raw system data."
+            "Built a daily Python scraping pipeline that pulls product and vendor data from supplier websites — app inventory stays in sync with no manual data entry.",
+            "Built an executive dashboard that shows live KPIs, vendor health and pipeline status in one view — the CEO and managers decide without digging through raw data.",
+            "Built a vendor email system that sends each vendor a daily status email based on their live state — replaced manual outreach."
         ]
     },
     {
         "title": "AI & Automation Engineer",
         "company": "MO4 Network",
         "start": "Dec 2025",
-        "end": "Present",
+        "end": "Aug 2026",
         "bullets": [
-            "Replaced hard-coded article role assignments with a map-based Airtable lookup engine — automated designer, editor, and executive allocation across hundreds of articles per cycle, eliminating manual coordination overhead entirely.",
-            "Built an n8n pipeline syncing guest invitation statuses from a client system to our internal DB in real time, with Siri voice integration — gave the backend team instant hands-free status lookups without opening a single dashboard.",
-            "Architected Aimina, a self-updating RAG-based AI news-pitching and writing agent — ingests 400+ articles daily from 20+ sources using vector embeddings and cosine similarity filtering, auto-refreshes weekly to match evolving publication standards, and replaced hours of daily manual editorial research.",
-            "Engineered a multi-platform product scraper in n8n targeting Shopify, Zamit, WooCommerce, and custom sites via API and HTML parsing — automated product data collection across all e-commerce verticals with no manual intervention.",
-            "Built an Airtable-integrated subtitles pipeline that auto-generates SRT files from audio, routes to editorial review, and applies corrections — eliminated the manual subtitle prep bottleneck and cut video production turnaround time.",
-            "Shipped a Python desktop app for multi-platform video downloading — eliminated editor dependency on unreliable third-party tools and enabled zero-setup local content sourcing.",
-            "Developed a Python subtitle-overlay tool with frame-accurate playback and real-time correction controls — reduced pre-publication subtitle errors and replaced the need for external validation software.",
-            "Built an automated content publishing pipeline that pulls post data from the internal system and distributes to the website and social media pages — removed manual publishing load from executives completely.",
-            "Created an automatic Google Drive folder-structuring tool that generates a standardized folder hierarchy per article on creation — closed the exec-to-designer handoff gap and eliminated folder setup as a recurring manual task.",
-            "Built a unified social media campaign reporting pipeline for the media buying team — aggregates cross-platform data into polished client-ready reports, meeting agency delivery standards without manual compilation.",
-            "Developed an internal push notification interface for urgent team-wide broadcasts — gave leadership a direct, reliable communication channel without relying on external tools.",
-            "Built an automated PDF compression pipeline for system-stored documents — reduced storage footprint at scale with zero manual effort."
+            "Built Aimina, a self-updating RAG news-pitching agent that reads 400+ articles a day from 20+ sources — replaced hours of daily editorial research.",
+            "Built a publishing pipeline that sends posts from the internal system to the website and social pages — executives no longer publish by hand.",
+            "Built a campaign reporting pipeline that merges cross-platform social data into client-ready reports — no manual compilation for the media buying team.",
+            "Built an Airtable lookup engine that assigns designers, editors and executives to hundreds of articles per cycle — replaced hard-coded rules and manual coordination.",
+            "Built a multi-platform product scraper in n8n for Shopify, Zamit, WooCommerce and custom sites — product data collected with no manual work.",
+            "Built a subtitles pipeline that generates SRT files from audio and routes them through editorial review — removed the manual bottleneck and cut video turnaround.",
+            "Built an n8n sync that mirrors guest invitation statuses into the internal DB in real time, with Siri voice lookup — the backend team checks status hands-free.",
+            "Built a Google Drive tool that creates a standard folder structure for every new article — closed the executive-to-designer handoff gap.",
+            "Built a Python subtitle-overlay tool with frame-accurate playback and live correction — fewer subtitle errors before publishing, no external software.",
+            "Built a Python desktop app for multi-platform video downloading — editors stopped relying on unreliable third-party tools.",
+            "Built a push notification interface for urgent team-wide broadcasts — leadership got a direct, reliable channel.",
+            "Built a PDF compression pipeline for stored documents — smaller storage footprint with zero manual effort."
         ]
     },
     {
@@ -36,11 +50,11 @@
         "start": "Sep 2024",
         "end": "Nov 2025",
         "bullets": [
-            "Updated insurance plan rates based on employee census data and insurer guidelines.",
+            "Built VBA testing tools that validate rate updates and flag anomalies — faster, more accurate QA.",
+            "Wrote PowerShell scripts that automate repetitive tasks — significantly less manual work.",
+            "Found and corrected systematic errors in the data flow — more accurate data.",
             "Debugged and optimized a medical proposal system using C# and no-code tools.",
-            "Improved data flow accuracy by identifying and correcting systematic errors.",
-            "Developed custom scripts using PowerShell to automate repetitive tasks, significantly reducing manual workload.",
-            "Created internal testing tools using VBA to validate rate updates, detect anomalies, and streamline the QA process for faster, more accurate verification."
+            "Updated insurance plan rates from employee census data and insurer guidelines."
         ]
     },
     {
@@ -49,13 +63,13 @@
         "start": "May 2024",
         "end": "Aug 2024",
         "bullets": [
-            "Researched and implemented AI tools to enhance workflows across marketing, operations, and customer service teams.",
-            "Developed automations using Power Automate, Zapier, and ClickUp to streamline repetitive tasks.",
-            "Built dashboards for task tracking, improving team collaboration and providing insights via KPIs like ticket status and performance.",
-            "Automated reporting pipelines to cut manual entry errors by 80% and reduce processing time by 60%.",
-            "Created an automated customer response system using Respond.io with custom AI logic, supporting 20+ service pages.",
-            "Managed 26 browser profiles and proxies for 11 team members with automated monitoring and credential tracking tools.",
-            "Delivered daily automated reporting alerts to reduce management overhead by 50%."
+            "Automated the reporting pipelines — 80% fewer manual entry errors and 60% less processing time.",
+            "Built daily automated reporting alerts — 50% less management overhead.",
+            "Built an automated customer response system on Respond.io with custom AI logic — supports 20+ service pages.",
+            "Built task-tracking dashboards with KPIs like ticket status and performance — better team collaboration.",
+            "Built automations in Power Automate, Zapier and ClickUp — repetitive tasks streamlined.",
+            "Built monitoring and credential-tracking tools for 26 browser profiles and proxies — covers 11 team members.",
+            "Researched and rolled out AI tools for the marketing, operations and customer service teams."
         ]
     }
 ]

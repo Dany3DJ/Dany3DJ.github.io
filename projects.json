@@ -1,25 +1,27 @@
 [
   {
-    "title": "Lockr",
-    "description": "SaaS platform for fitness coaches — client check-ins, training plans, progress photos, and payment collection in one mobile-first dashboard. Built end-to-end solo: React + TypeScript frontend, Cloudflare Workers + Postgres backend, JWT auth, local payment rails, and a two-environment Playwright test suite guarding every release.",
-    "folder": "lockr",
-    "featured": true,
-    "images": [
-      "1.png",
-      "2.png"
-    ]
-  },
-  {
     "title": "Aimina",
-    "description": "Self-retraining AI editorial agent that triages the day's news across MO4 Network's publications — GPT scoring, vector-embedding similarity search for deduplication (Supabase + pgvector), and Telegram delivery. Turned hours of manual multi-feed review into an automated morning pipeline that retrains itself weekly against evolving publication standards.",
+    "description": "Self-retraining AI editorial agent that triages the day's news across MO4 Network's publications — GPT scoring, vector-embedding similarity search for deduplication (Supabase + pgvector), and delivery into the team's Airtable. Turned hours of manual multi-feed review into an automated morning pipeline that retrains itself weekly against evolving publication standards.",
     "folder": "aimina",
     "featured": true,
     "images": [],
     "stats": [
-      { "value": "400+", "label": "articles scored daily" },
-      { "value": "20+", "label": "news sources ingested" },
-      { "value": "56", "label": "node AI pipeline" },
-      { "value": "Weekly", "label": "self-retraining loop" }
+      {
+        "value": "400+",
+        "label": "articles scored daily"
+      },
+      {
+        "value": "20+",
+        "label": "news sources ingested"
+      },
+      {
+        "value": "56",
+        "label": "node AI pipeline"
+      },
+      {
+        "value": "Weekly",
+        "label": "self-retraining loop"
+      }
     ]
   },
   {
@@ -29,10 +31,22 @@
     "featured": true,
     "images": [],
     "stats": [
-      { "value": "150+", "label": "storefronts scraped daily" },
-      { "value": "23", "label": "platform-specific scrapers" },
-      { "value": "50k+", "label": "items per catalog handled" },
-      { "value": "0", "label": "manual checks required" }
+      {
+        "value": "150+",
+        "label": "storefronts scraped daily"
+      },
+      {
+        "value": "23",
+        "label": "platform-specific scrapers"
+      },
+      {
+        "value": "50k+",
+        "label": "items per catalog handled"
+      },
+      {
+        "value": "0",
+        "label": "manual checks required"
+      }
     ]
   },
   {

@@ -1,0 +1,181 @@
+# Daniel Wissa
+
+> Solutions and AI engineer. Works across AI, automation, software and hardware: plans the product first, then builds all of it. Currently Solutions & AI Engineer at All In Functional Health.
+
+## Common questions
+
+### What does Daniel Wissa do?
+
+Solutions and AI engineer. Works across AI, automation, software and hardware: plans the product first, then builds all of it.
+
+### Where does he work now?
+
+Solutions & AI Engineer at All In Functional Health, since Sep 2026.
+
+### Where has he worked before?
+
+Botit App as Part-Time Automating Engineer, Jan 2026 to Aug 2026; MO4 Network as AI & Automation Engineer, Dec 2025 to Aug 2026; Santeon Group as Rate Analyst, Sep 2024 to Nov 2025; London in Arabic as Junior AI & Automation Specialist, May 2024 to Aug 2024.
+
+### What is his background?
+
+He is a mechatronics engineer, so he works on both hardware and software.
+
+### What is he strongest at?
+
+UX, ideas and features, research, planning, build. He plans the product first, then builds it end to end.
+
+### What has he built?
+
+Gene Data Platform: AIFH's single source for genetic reports; AIFH Learn: AIFH's staff training platform; Metis: AIFH's verified research tool; Aimina: MO4's daily news agent; Scrapling: Botit's vendor scraper; ReportFlow: MO4's campaign report builder; The Spyfall Game: My own party game.
+
+### What results has he delivered?
+
+Rebuilt the pipeline's data step on DuckDB + Parquet — 2× faster and 55% cheaper to run. (All In Functional Health) Automated the reporting pipelines — 80% fewer manual entry errors and 60% less processing time. (London in Arabic) Built daily automated reporting alerts — 50% less management overhead. (London in Arabic)
+
+### Which tools does he use?
+
+Python, AWS, Claude, TypeScript, React, FastAPI, Postgres, Google Cloud, Docker, Cloudflare Workers, Supabase, OpenAI, Node.js, Svelte, DuckDB, AWS Lambda, DynamoDB, S3, Playwright, GitHub Actions, SQL, Gemini, pgvector, Railway, n8n, Airtable, Power BI, Tableau, REST APIs, Meta API, WhatsApp API, Telegram bots, Google Drive API, Zapier, Power Automate, ClickUp, ESP32, Arduino, NFC, C#, PowerShell, VBA, Unity, JavaScript, HTML, Web scraping, RAG, Vector search.
+
+### How can a recruiter contact him?
+
+LinkedIn: https://www.linkedin.com/in/dany3dj/ or email: Danyjkw@hotmail.com
+
+## Experience
+
+### Solutions & AI Engineer, All In Functional Health (Sep 2026 to Present)
+
+- Co-built a serverless AWS genomics pipeline (HealthOmics, Lambda, EventBridge) that turns a raw DNA file into a finished client report — no manual steps.
+- Rebuilt the pipeline's data step on DuckDB + Parquet — 2× faster and 55% cheaper to run.
+- Built a gene data platform in Python + FastAPI that pulls gene data from 37 public biology databases and checks every value — one trusted source for every genetic report.
+- Built an AI research tool on Claude and 5 scholarly databases that answers health questions with cited sources — any claim the paper doesn't support is removed automatically.
+- Built AIFH Learn, a Node.js onboarding platform with narrated, animated lessons and interactive maps — new staff learn the whole system, and outdated content can't go live.
+- Built the pipeline's Excel/PDF report generator and a React dashboard — every sample is tracked.
+
+### Part-Time Automating Engineer, Botit App (Jan 2026 to Aug 2026)
+
+- Built a daily Python scraping pipeline that pulls product and vendor data from supplier websites — app inventory stays in sync with no manual data entry.
+- Built an executive dashboard that shows live KPIs, vendor health and pipeline status in one view — the CEO and managers decide without digging through raw data.
+- Built a vendor email system that sends each vendor a daily status email based on their live state — replaced manual outreach.
+
+### AI & Automation Engineer, MO4 Network (Dec 2025 to Aug 2026)
+
+- Built Aimina, a self-updating RAG news-pitching agent that reads 400+ articles a day from 20+ sources — replaced hours of daily editorial research.
+- Built a publishing pipeline that sends posts from the internal system to the website and social pages — executives no longer publish by hand.
+- Built a campaign reporting pipeline that merges cross-platform social data into client-ready reports — no manual compilation for the media buying team.
+- Built an Airtable lookup engine that assigns designers, editors and executives to hundreds of articles per cycle — replaced hard-coded rules and manual coordination.
+- Built a multi-platform product scraper in n8n for Shopify, Zamit, WooCommerce and custom sites — product data collected with no manual work.
+- Built a subtitles pipeline that generates SRT files from audio and routes them through editorial review — removed the manual bottleneck and cut video turnaround.
+- Built an n8n sync that mirrors guest invitation statuses into the internal DB in real time, with Siri voice lookup — the backend team checks status hands-free.
+- Built a Google Drive tool that creates a standard folder structure for every new article — closed the executive-to-designer handoff gap.
+- Built a Python subtitle-overlay tool with frame-accurate playback and live correction — fewer subtitle errors before publishing, no external software.
+- Built a Python desktop app for multi-platform video downloading — editors stopped relying on unreliable third-party tools.
+- Built a push notification interface for urgent team-wide broadcasts — leadership got a direct, reliable channel.
+- Built a PDF compression pipeline for stored documents — smaller storage footprint with zero manual effort.
+
+### Rate Analyst, Santeon Group (Sep 2024 to Nov 2025)
+
+- Built VBA testing tools that validate rate updates and flag anomalies — faster, more accurate QA.
+- Wrote PowerShell scripts that automate repetitive tasks — significantly less manual work.
+- Found and corrected systematic errors in the data flow — more accurate data.
+- Debugged and optimized a medical proposal system using C# and no-code tools.
+- Updated insurance plan rates from employee census data and insurer guidelines.
+
+### Junior AI & Automation Specialist, London in Arabic (May 2024 to Aug 2024)
+
+- Automated the reporting pipelines — 80% fewer manual entry errors and 60% less processing time.
+- Built daily automated reporting alerts — 50% less management overhead.
+- Built an automated customer response system on Respond.io with custom AI logic — supports 20+ service pages.
+- Built task-tracking dashboards with KPIs like ticket status and performance — better team collaboration.
+- Built automations in Power Automate, Zapier and ClickUp — repetitive tasks streamlined.
+- Built monitoring and credential-tracking tools for 26 browser profiles and proxies — covers 11 team members.
+- Researched and rolled out AI tools for the marketing, operations and customer service teams.
+
+## Featured projects
+
+### Gene Data Platform: AIFH's single source for genetic reports
+
+- The problem: A genetic report draws on 37 public biology databases. Checking every fact by hand is slow, and one wrong value can end up in front of a client.
+- What it does: The platform mirrors every source, saves each answer raw with a checksum, checks it a second way and audits it. Nothing with a failed check reaches a report.
+- Keywords: Python, FastAPI, Data validation, Audit trail
+- Numbers: 37 public databases mirrored; 743 genes covered; 3,524 automated tests; 0 audit failures
+
+### AIFH Learn: AIFH's staff training platform
+
+- The problem: New staff had to learn a complex genetic-testing system from scattered documents and busy colleagues.
+- What it does: 40 narrated, animated lessons, interactive maps and print-ready guides. Every spoken line is tied to a checked fact, so outdated content cannot go live.
+- Keywords: Node.js, Narrated lessons, Interactive maps, Fact-checked
+- Numbers: 40 animated chapters; 81 min of narrated lessons; 885 spoken lines fact-checked
+
+### Metis: AIFH's verified research tool
+
+- The problem: A clinician cannot read 80 abstracts between patients, and cannot trust an AI that invents references.
+- What it does: Type a supplement, condition or gene. Metis pulls real studies from 5 scholarly databases and extracts quoted claims. Then code drops any claim whose quote or numbers are not in the paper.
+- Keywords: Claude, FastAPI, Svelte, pgvector, Cited answers
+- Numbers: 5 scholarly databases searched; 1,318 automated Python tests; 43 error types, each tested
+
+### Aimina: MO4's daily news agent
+
+- The problem: Editors lost hours every morning reading 20+ news feeds to find the few stories worth covering.
+- What it does: Reads 400+ articles a day, scores each one with AI, drops duplicates and sends the best pitches into the editorial Airtable. It retrains itself weekly to match each publication.
+- Keywords: RAG, GPT scoring, pgvector, Supabase, Airtable
+- Numbers: 400+ articles scored daily; 20+ news sources ingested; 56 node AI pipeline; Weekly self-retraining loop
+
+### Scrapling: Botit's vendor scraper
+
+- The problem: Tracking prices and stock across 150+ supplier stores meant opening every site by hand, every day.
+- What it does: Visits every store daily, across 23 e-commerce platforms, and records what changed: prices, stock and new products. Handles catalogs of 50,000+ items with no manual checks.
+- Keywords: FastAPI, Docker, n8n, Postgres, Change detection
+- Numbers: 150+ storefronts scraped daily; 23 platform-specific scrapers; 50k+ items per catalog handled; 0 manual checks required
+
+### ReportFlow: MO4's campaign report builder
+
+- The problem: Media buyers screenshotted every post and assembled each client report by hand.
+- What it does: Pulls campaign data for 14 brands, captures the live posts and produces branded, client-ready PDF reports.
+- Keywords: Airtable, Headless Chromium, PDF reports, Instagram
+- Numbers: 14 media brands reported; 0 screenshots taken by hand
+
+### The Spyfall Game: My own party game
+
+- The game: One player is the spy and has no idea where everyone is. The rest ask careful questions and try not to give the place away. It ends friendships and starts rematches.
+- What I built: Plays on one shared phone or online on separate devices. 72 places, 132 items, optional roles and an Insanity Mode that gives some innocent players a believable wrong word. Free, with no signup.
+- Keywords: React, Framer Motion, Firebase, Cloudflare Pages
+- Numbers: 3-10 players per round; 72 places; 132 items; 0 signups or downloads
+
+## More projects
+
+### Botit Sidekick: Botit's executive dashboard
+
+- The problem: Management pieced together the state of the business from scattered updates.
+- What it does: One live dashboard for vendor health, team status and the key numbers.
+- Keywords: Live KPIs, Vendor health
+
+### Trader: Stock signal engine for the Egyptian Exchange
+
+- The problem: No one can follow 261 tickers across 18 sectors by hand.
+- What it does: Scans the market with custom technical analysis, has AI judge each signal and sends it on Telegram with one-tap trade logging.
+- Keywords: Technical analysis, Gemini, Telegram, Backtesting
+
+### AudioViz: Music-reactive visuals and LED lights
+
+- The problem: Lights and visuals rarely move with the music in real time.
+- What it does: Analyses sound live and drives on-screen effects and physical LED lights together, with beat detection.
+- Keywords: FFT, ESP32, Beat detection
+
+### Nathalie: MO4's team notification app
+
+- The problem: MO4 teams needed one place for important notices and announcements, and management needed quick answers from Airtable.
+- What it does: An internal push notification app for MO4 teams. It also has an assistant that lets management query Airtable for at-a-glance updates.
+- Keywords: Push notifications, AI assistant, Airtable
+
+### Botit Emails: Botit's daily vendor emails
+
+- The problem: Staff followed up with every vendor by hand to confirm nothing had changed.
+- What it does: Sends each vendor a personalised status email every day, written from live system data.
+- Keywords: Email automation, Live data
+
+## Links
+
+- [Portfolio](https://dany3dj.github.io/): the full site, with visuals for every project
+- [Experience data](https://dany3dj.github.io/experience.json): every role and its results, as JSON
+- [Projects data](https://dany3dj.github.io/projects.json): project list, as JSON
+- [LinkedIn](https://www.linkedin.com/in/dany3dj/): contact and work history
